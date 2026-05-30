@@ -1,2 +1,1 @@
-# kodOS
-OSDV for funsies
+
